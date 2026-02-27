@@ -81,9 +81,10 @@
 
 ### 🏃 Current Goals
 
-- [ ] Run a marathon
-- [ ] Build an AI-powered side project
-- [ ] Contribute to open source
+- [ ] Run another sub 3 marathon
+- [ ] Get FTP over 300
+- [ ] Build AGI
+- [ ] Retire
 - [x] Set up a killer GitHub profile ✅
 
 ---
