@@ -81,9 +81,9 @@
 
 ### 🏃 Current Goals
 
-- [ ] Run another sub 3 marathon
-- [ ] Get FTP over 300
-- [ ] Build AGI
+- [ ] Keep running sub 3 marathons
+- [ ] Ride my bike more
+- [ ] Build AGI & data centres on Neptune 😏
 - [ ] Retire
 - [x] Set up a killer GitHub profile ✅
 
